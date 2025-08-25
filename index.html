@@ -52,6 +52,9 @@
     .idle { position:absolute; inset:0; display:grid; place-items:center; text-align:center; color:#aab4c2; padding:20px; }
     .idle h2 { margin:0 0 8px; font-size: clamp(14px, 3vmin, 22px); }
     .idle p { margin:0; font-size: clamp(12px, 2vmin, 16px); }
+    /* TEMP: 關掉待機層避免擋住按鈕 */
+    .idle { display: none !important; }
+    .controls { z-index: 10; position: absolute; }
 
   </style>
 </head>
